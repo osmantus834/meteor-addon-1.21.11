@@ -24,7 +24,8 @@ public class AddonTemplate extends MeteorAddon {
 
         // Modules
         Modules.get().add(new ModuleExample());
-
+        Modules.get().add(new com.example.addon.modules.StorageEspPlus());
+        Modules.get().add(new com.example.addon.modules.AnchorPlus());
         // Commands
         Commands.add(new CommandExample());
 
